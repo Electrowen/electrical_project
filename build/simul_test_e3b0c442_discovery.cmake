@@ -1,0 +1,20 @@
+include("/snap/cmake/1596/share/cmake-4.5/Modules/GoogleTestAddTests.cmake")
+gtest_discover_tests_impl(
+  TEST_TARGET [==[simul_test]==]
+  TEST_EXECUTABLE [==[/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/build/simul_test]==]
+  TEST_EXECUTOR [==[]==]
+  TEST_WORKING_DIR [==[/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/build]==]
+  TEST_EXTRA_ARGS [==[]==]
+  TEST_PROPERTIES [==[]==]
+  TEST_PREFIX [==[]==]
+  TEST_SUFFIX [==[]==]
+  TEST_FILTER [==[]==]
+  NO_PRETTY_TYPES [==[FALSE]==]
+  NO_PRETTY_VALUES [==[FALSE]==]
+  TEST_LIST [==[simul_test_TESTS]==]
+  CTEST_FILE [==[/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/build/simul_test_e3b0c442_tests.cmake]==]
+  TEST_DISCOVERY_TIMEOUT [==[5]==]
+  TEST_DISCOVERY_EXTRA_ARGS [==[]==]
+  TEST_XML_OUTPUT_DIR [==[]==]
+  TEST_JSON_OUTPUT_DIR [==[/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/build]==]
+)

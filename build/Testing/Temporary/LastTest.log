@@ -1,0 +1,19 @@
+Start testing: Dec 29 17:38 CET
+----------------------------------------------------------
+Unable to find executable: simul_test_NOT_BUILT
+1/1 Testing: simul_test_NOT_BUILT
+1/1 Test: simul_test_NOT_BUILT
+Command: ""
+Directory: /home/owen/Bureau/M1/COO/PROJET COO/electrical_project/build
+"simul_test_NOT_BUILT" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"simul_test_NOT_BUILT" end time: Dec 29 17:38 CET
+"simul_test_NOT_BUILT" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 29 17:38 CET

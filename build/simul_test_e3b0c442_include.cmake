@@ -1,0 +1,5 @@
+if(EXISTS "/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/build/simul_test_e3b0c442_tests.cmake")
+  include("/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/build/simul_test_e3b0c442_tests.cmake")
+else()
+  add_test(simul_test_NOT_BUILT simul_test_NOT_BUILT)
+endif()

@@ -1,0 +1,37 @@
+{
+  "tests": 5,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "DynamicArrayTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "OperatorAssignEmpty",
+          "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/DynamicArrayTest.cpp",
+          "line": 5
+        },
+        {
+          "name": "OperatorBracketOutOfRangeWhenEmpty",
+          "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/DynamicArrayTest.cpp",
+          "line": 18
+        },
+        {
+          "name": "PushBackAndAccess",
+          "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/DynamicArrayTest.cpp",
+          "line": 27
+        },
+        {
+          "name": "PopBack",
+          "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/DynamicArrayTest.cpp",
+          "line": 47
+        },
+        {
+          "name": "OperatorAssignWithData",
+          "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/DynamicArrayTest.cpp",
+          "line": 60
+        }
+      ]
+    }
+  ]
+}
