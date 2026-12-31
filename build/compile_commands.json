@@ -10,5 +10,11 @@
   "command": "/usr/bin/c++  -I\"/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/include\" -g -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/simul_test.dir/tests/DynamicArrayTest.cpp.o -c \"/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/tests/DynamicArrayTest.cpp\"",
   "file": "/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/tests/DynamicArrayTest.cpp",
   "output": "CMakeFiles/simul_test.dir/tests/DynamicArrayTest.cpp.o"
+},
+{
+  "directory": "/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/build",
+  "command": "/usr/bin/c++  -I\"/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/include\" -g -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/simul_test.dir/tests/QuantityTest.cpp.o -c \"/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/tests/QuantityTest.cpp\"",
+  "file": "/home/owen/Bureau/M1/COO/PROJET COO/electrical_project/tests/QuantityTest.cpp",
+  "output": "CMakeFiles/simul_test.dir/tests/QuantityTest.cpp.o"
 }
 ]

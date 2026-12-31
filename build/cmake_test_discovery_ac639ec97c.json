@@ -1,5 +1,5 @@
 {
-  "tests": 5,
+  "tests": 11,
   "name": "AllTests",
   "testsuites": [
     {
@@ -30,6 +30,42 @@
           "name": "OperatorAssignWithData",
           "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/DynamicArrayTest.cpp",
           "line": 60
+        }
+      ]
+    },
+    {
+      "name": "QuantityTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "OperationPlusTest",
+          "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/QuantityTest.cpp",
+          "line": 5
+        },
+        {
+          "name": "OperationMoinsTest",
+          "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/QuantityTest.cpp",
+          "line": 15
+        },
+        {
+          "name": "ComparaisonEqualsTrue",
+          "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/QuantityTest.cpp",
+          "line": 25
+        },
+        {
+          "name": "ComparaisonEqualsFalse",
+          "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/QuantityTest.cpp",
+          "line": 32
+        },
+        {
+          "name": "ComparaisonNonEqualsTrue",
+          "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/QuantityTest.cpp",
+          "line": 39
+        },
+        {
+          "name": "ComparaisonNonEqualsFalse",
+          "file": "\/home\/owen\/Bureau\/M1\/COO\/PROJET COO\/electrical_project\/tests\/QuantityTest.cpp",
+          "line": 46
         }
       ]
     }

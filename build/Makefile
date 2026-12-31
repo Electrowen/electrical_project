@@ -213,6 +213,30 @@ tests/DynamicArrayTest.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simul_test.dir/build.make CMakeFiles/simul_test.dir/tests/DynamicArrayTest.cpp.s
 .PHONY : tests/DynamicArrayTest.cpp.s
 
+tests/QuantityTest.o: tests/QuantityTest.cpp.o
+.PHONY : tests/QuantityTest.o
+
+# target to build an object file
+tests/QuantityTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simul_test.dir/build.make CMakeFiles/simul_test.dir/tests/QuantityTest.cpp.o
+.PHONY : tests/QuantityTest.cpp.o
+
+tests/QuantityTest.i: tests/QuantityTest.cpp.i
+.PHONY : tests/QuantityTest.i
+
+# target to preprocess a source file
+tests/QuantityTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simul_test.dir/build.make CMakeFiles/simul_test.dir/tests/QuantityTest.cpp.i
+.PHONY : tests/QuantityTest.cpp.i
+
+tests/QuantityTest.s: tests/QuantityTest.cpp.s
+.PHONY : tests/QuantityTest.s
+
+# target to generate assembly for a file
+tests/QuantityTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simul_test.dir/build.make CMakeFiles/simul_test.dir/tests/QuantityTest.cpp.s
+.PHONY : tests/QuantityTest.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -230,6 +254,9 @@ help:
 	@echo "... tests/DynamicArrayTest.o"
 	@echo "... tests/DynamicArrayTest.i"
 	@echo "... tests/DynamicArrayTest.s"
+	@echo "... tests/QuantityTest.o"
+	@echo "... tests/QuantityTest.i"
+	@echo "... tests/QuantityTest.s"
 .PHONY : help
 
 

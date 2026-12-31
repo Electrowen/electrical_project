@@ -3,6 +3,7 @@ simul_test: \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o \
   CMakeFiles/simul_test.dir/tests/DynamicArrayTest.cpp.o \
+  CMakeFiles/simul_test.dir/tests/QuantityTest.cpp.o \
   /usr/lib/x86_64-linux-gnu/libgtest_main.a \
   /usr/lib/x86_64-linux-gnu/libgtest.a \
   /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so \
@@ -40,6 +41,8 @@ simul_test: \
 /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o:
 
 CMakeFiles/simul_test.dir/tests/DynamicArrayTest.cpp.o:
+
+CMakeFiles/simul_test.dir/tests/QuantityTest.cpp.o:
 
 /usr/lib/x86_64-linux-gnu/libgtest_main.a:
 
